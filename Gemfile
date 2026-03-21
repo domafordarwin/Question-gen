@@ -8,7 +8,7 @@ gem "propshaft"
 gem "pg", "~> 1.1", group: :production
 
 # Use SQLite for development/test
-gem "sqlite3", "~> 2.0", groups: [:development, :test]
+gem "sqlite3", "~> 2.9", groups: [:development, :test]
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
